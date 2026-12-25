@@ -44,3 +44,11 @@ File organization completed!
 
 ## 8. Conclusion
 The Automated File Organizer successfully organizes files automatically using Python. It reduces manual work and makes file management easier and more efficient.
+## Intern Details
+
+**Candidate Name:** Jonah Princy M  
+**Selected For:** Python Programming  
+**Organization:** Codtech IT Solutions Private Limited  
+**Duration:** 4 Weeks  
+**Internship Period:** 06 December 2026 – 03 January 2027  
+**Intern ID:** CIS839
