@@ -51,4 +51,4 @@ The Automated File Organizer successfully organizes files automatically using Py
 **Organization:** Codtech IT Solutions Private Limited  
 **Duration:** 4 Weeks  
 **Internship Period:** 06 December 2026 – 03 January 2027  
-**Intern ID:** CIS839
+**Intern ID:** CIS839.
